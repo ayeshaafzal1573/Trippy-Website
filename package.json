@@ -1,0 +1,33 @@
+{
+  "name": "trippy",
+  "version": "0.1.0",
+  "private": true,
+  "author": "Ayesha Afzal",
+  "scripts": {
+    "serve": "vite preview",
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview",
+    "start": "vite"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "aos": "^2.3.4",
+    "bootstrap": "^5.3.8",
+    "jquery": "^3.7.1",
+    "popper.js": "^1.16.1",
+    "roboto-fontface": "^0.10.0",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.1",
+    "webfontloader": "^1.6.28"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.3.5",
+    "vite-plugin-vuetify": "^2.1.2",
+    "vue-cli-plugin-vuetify": "^2.5.8",
+    "vue-concise-slider": "^4.2.5"
+  },
+  "license": "ISC",
+  "type": "module"
+}
